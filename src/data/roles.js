@@ -5,6 +5,7 @@ import {
   ShieldCheck,
   MessageSquare,
 } from "lucide-react";
+import { DATA_SCIENTIST_IMAGE, CYBER_SECURITY_IMAGE } from "./roleImages";
 
 export const ROLES = [
   {
@@ -52,7 +53,7 @@ export const ROLES = [
     codename: "THE DETECTIVE",
     job: "Data Analyst",
     icon: Search,
-    image: "/assets/Cathy_Detective.png", // Cathy_detective.ai needs exporting to PNG first
+    image: DATA_SCIENTIST_IMAGE,
     tagline: "Finds the story in the numbers.",
     brief:
       "Somewhere in this login data is the evidence. Find the row that doesn't belong.",
@@ -72,7 +73,7 @@ export const ROLES = [
     codename: "THE GUARDIAN",
     job: "Cyber Security Analyst",
     icon: ShieldCheck,
-    image: "/assets/Cathy-Guardian.png",
+    image: CYBER_SECURITY_IMAGE,
     tagline: "Thinks like a hacker. Works for the good guys.",
     brief: "Two of these six emails let the hacker in. Spot the fakes.",
     avatarAccent: "#10B981",

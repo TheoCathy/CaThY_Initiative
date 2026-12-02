@@ -4,12 +4,32 @@
 
 @layer base {
   body {
-    @apply bg-cathy-secondary text-white font-display antialiased;
+    @apply bg-cathy-secondary text-white font-display antialiased text-lg leading-relaxed;
+    background-image: radial-gradient(
+        circle at 1px 1px,
+        rgba(139, 92, 246, 0.12) 1px,
+        transparent 0
+      );
+    background-size: 22px 22px;
+  }
+
+  @media (min-width: 768px) {
+    body {
+      @apply text-base;
+    }
   }
 }
 
-@layer utilities {
+@layer components {
+  .sticker {
+    @apply shadow-card;
+  }
+
   .text-gradient {
-    @apply bg-gradient-to-r from-cathy-primary to-red-400 bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-cathy-primary via-cathy-pink to-cathy-violet bg-clip-text text-transparent;
+  }
+
+  .border-3 {
+    border-width: 3px;
   }
 }
